@@ -1,0 +1,107 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #080d19;
+    color: white;
+    min-height: 100vh;
+}
+
+.register-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.register-card {
+    width: 100%;
+    max-width: 450px;
+    background: #111c30;
+    padding: 40px;
+    border-radius: 15px;
+    border: 1px solid #263751;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.4);
+}
+
+.register-card h2 {
+    text-align: center;
+    color: #22bfff;
+    font-weight: bold;
+}
+
+.subtitle {
+    text-align: center;
+    color: #aab5c5;
+    margin-bottom: 30px;
+}
+
+.register-card label {
+    margin-bottom: 8px;
+    color: #dce5f2;
+}
+
+.form-control {
+    background: #080d19;
+    border: 1px solid #34445d;
+    color: white;
+    padding: 12px;
+}
+
+.form-control:focus {
+    background: #080d19;
+    color: white;
+    border-color: #22bfff;
+    box-shadow: none;
+}
+
+.form-control::placeholder {
+    color: #78869b;
+}
+
+.register-btn {
+    background: #22bfff;
+    color: #080d19;
+    font-weight: bold;
+    padding: 12px;
+    margin-top: 10px;
+}
+
+.register-btn:hover {
+    background: #079bdc;
+}
+
+#message {
+    text-align: center;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.login-link {
+    text-align: center;
+    margin-top: 22px;
+    color: #aab5c5;
+}
+
+.login-link a,
+.home-link {
+    color: #22bfff;
+    text-decoration: none;
+}
+
+.home-link {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.login-link a:hover,
+.home-link:hover {
+    text-decoration: underline;
+}

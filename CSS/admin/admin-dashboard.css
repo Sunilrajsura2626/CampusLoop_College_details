@@ -1,0 +1,419 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #101827;
+    color: white;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+.admin-navbar {
+    background: #172337;
+    border-bottom: 1px solid #334155;
+}
+
+.welcome-section {
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 15px;
+    border-left: 5px solid #3b82f6;
+}
+
+.welcome-section h1 {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.welcome-section p {
+    color: #cbd5e1;
+    margin-top: 10px;
+    margin-bottom: 0;
+}
+
+.section-title {
+    font-weight: bold;
+}
+
+.admin-card {
+    height: 100%;
+    min-height: 275px;
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #334155;
+    display: flex;
+    flex-direction: column;
+    transition: 0.3s;
+}
+
+.admin-card:hover {
+    transform: translateY(-6px);
+    border-color: #60a5fa;
+}
+
+.admin-icon {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.admin-card h4 {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.admin-card p {
+    color: #cbd5e1;
+    font-size: 14px;
+    line-height: 1.6;
+    flex-grow: 1;
+}
+
+.manage-btn {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    background: #2563eb;
+    color: white;
+    padding: 11px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.manage-btn:hover {
+    background: #1d4ed8;
+    color: white;
+}
+
+.exam-admin {
+    border-top: 4px solid #3b82f6;
+}
+
+.fee-admin {
+    border-top: 4px solid #22c55e;
+}
+
+.library-admin {
+    border-top: 4px solid #a855f7;
+}
+
+.other-admin {
+    border-top: 4px solid #eab308;
+}
+
+.admin-info {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #334155;
+}
+
+.admin-info h4 {
+    margin-bottom: 15px;
+}
+
+.admin-info ul {
+    color: #cbd5e1;
+    line-height: 2;
+    padding-left: 22px;
+    margin-bottom: 0;
+}
+
+.back-btn {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    border: 1px solid #64748b;
+    padding: 11px 22px;
+    border-radius: 8px;
+}
+
+.back-btn:hover {
+    background: #334155;
+    color: white;
+}
+
+.admin-footer {
+    background: #172337;
+    text-align: center;
+    padding: 18px;
+    color: #cbd5e1;
+    margin-top: 40px;
+}
+
+@media (max-width: 576px) {
+    .welcome-section h1 {
+        font-size: 24px;
+    }
+
+    .welcome-section {
+        padding: 22px;
+    }
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #101827;
+    color: white;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+
+/* Navbar */
+
+.admin-navbar {
+    background: #172337;
+    border-bottom: 1px solid #334155;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.navbar-brand {
+    font-size: 23px;
+    letter-spacing: 1px;
+}
+
+.admin-name {
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+.logout-btn {
+    background: #dc3545;
+    color: white;
+    text-decoration: none;
+    padding: 9px 17px;
+    border-radius: 7px;
+    font-size: 14px;
+}
+
+.logout-btn:hover {
+    background: #b02a37;
+    color: white;
+}
+
+
+/* Welcome Section */
+
+.welcome-section {
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 15px;
+    border-left: 5px solid #3b82f6;
+}
+
+.welcome-section h1 {
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.welcome-section p {
+    color: #cbd5e1;
+    margin-bottom: 0;
+    line-height: 1.6;
+}
+
+
+/* Section Heading */
+
+.section-heading h2 {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.section-heading p {
+    color: #94a3b8;
+    margin-top: 8px;
+}
+
+
+/* Admin Cards */
+
+.admin-card {
+    height: 100%;
+    min-height: 285px;
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #334155;
+
+    display: flex;
+    flex-direction: column;
+
+    transition: 0.3s;
+}
+
+.admin-card:hover {
+    transform: translateY(-7px);
+    border-color: #60a5fa;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+
+/* Card Icons */
+
+.admin-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+
+/* Card Titles */
+
+.admin-card h4 {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+
+/* Card Description */
+
+.admin-card p {
+    color: #cbd5e1;
+    font-size: 14px;
+    line-height: 1.7;
+    flex-grow: 1;
+}
+
+
+/* Different Card Colors */
+
+.exam-admin {
+    border-top: 4px solid #3b82f6;
+}
+
+.fee-admin {
+    border-top: 4px solid #22c55e;
+}
+
+.library-admin {
+    border-top: 4px solid #a855f7;
+}
+
+.other-admin {
+    border-top: 4px solid #eab308;
+}
+
+
+/* Manage Buttons */
+
+.manage-btn {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+
+    background: #2563eb;
+    color: white;
+
+    padding: 11px;
+    border-radius: 8px;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.manage-btn:hover {
+    background: #1d4ed8;
+    color: white;
+}
+
+
+/* Admin Instructions */
+
+.admin-info {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #334155;
+}
+
+.admin-info h3 {
+    font-size: 21px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.admin-info ul {
+    color: #cbd5e1;
+    line-height: 2;
+    padding-left: 22px;
+    margin-bottom: 0;
+}
+
+
+/* Student Dashboard Button */
+
+.student-btn {
+    display: inline-block;
+    background: transparent;
+    border: 1px solid #64748b;
+    color: white;
+
+    text-decoration: none;
+    padding: 12px 22px;
+
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.student-btn:hover {
+    background: #334155;
+    color: white;
+}
+
+
+/* Footer */
+
+.admin-footer {
+    background: #172337;
+    text-align: center;
+    padding: 18px;
+    color: #cbd5e1;
+    margin-top: 40px;
+}
+
+.admin-footer p {
+    margin-bottom: 0;
+}
+
+
+/* Mobile Responsive */
+
+@media (max-width: 576px) {
+
+    .welcome-section {
+        padding: 22px;
+    }
+
+    .welcome-section h1 {
+        font-size: 24px;
+    }
+
+    .section-heading h2 {
+        font-size: 22px;
+    }
+
+    .admin-name {
+        display: none;
+    }
+
+}
+
+}

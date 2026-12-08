@@ -1,0 +1,209 @@
+
+/* =========================
+   CAMPUSLOOP DASHBOARD CSS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', Arial, sans-serif;
+    background: #080d19;
+    color: #ffffff;
+}
+
+
+/* NAVBAR */
+
+.dashboard-navbar {
+    background: #121c2e;
+    padding: 18px 0;
+    border-bottom: 1px solid #26364e;
+}
+
+.navbar-brand {
+    font-size: 25px;
+    font-weight: 800;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.navbar-brand span {
+    color: #38bdf8;
+}
+
+.home-btn {
+    display: inline-block;
+    background: #0ea5e9;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.home-btn:hover {
+    background: #0284c7;
+    color: white;
+}
+
+
+/* DASHBOARD SECTION */
+
+.dashboard-section {
+    min-height: 100vh;
+    padding: 60px 0;
+    background: linear-gradient(135deg, #080d19, #14243c);
+}
+
+
+/* WELCOME CARD */
+
+.welcome-card {
+    background: #121c2e;
+    border: 1px solid #26364e;
+    border-radius: 18px;
+    padding: 45px 25px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.welcome-icon {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.welcome-card h1 {
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.welcome-card h1 span {
+    color: #38bdf8;
+}
+
+.welcome-card p {
+    color: #9ba9bd;
+    font-size: 15px;
+}
+
+
+/* DASHBOARD INFORMATION CARDS */
+
+.dashboard-card {
+    height: 100%;
+    background: #121c2e;
+    border: 1px solid #26364e;
+    border-radius: 15px;
+    padding: 28px;
+    transition: 0.3s;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+    border-color: #38bdf8;
+}
+
+.dashboard-card h5 {
+    color: #9ba9bd;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.dashboard-card h3 {
+    color: #38bdf8;
+    font-size: 23px;
+    font-weight: 700;
+}
+
+
+/* DASHBOARD CONTENT */
+
+.dashboard-card p {
+    color: #aab6c8;
+    line-height: 1.7;
+}
+
+.dashboard-card hr {
+    border-color: #30415a;
+}
+
+
+/* BUTTONS */
+
+.dashboard-card .home-btn {
+    margin-top: 10px;
+}
+
+.logout-btn {
+    display: inline-block;
+    background: #dc3545;
+    color: white;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 8px;
+    margin: 10px 0 0 10px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.logout-btn:hover {
+    background: #bb2d3b;
+}
+
+
+/* FOOTER */
+
+.dashboard-footer {
+    background: #121c2e;
+    border-top: 1px solid #26364e;
+    padding: 22px;
+    text-align: center;
+    color: #9ba9bd;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .dashboard-section {
+        padding: 35px 0;
+    }
+
+    .welcome-card {
+        padding: 30px 20px;
+    }
+
+    .welcome-card h1 {
+        font-size: 25px;
+    }
+
+    .dashboard-card {
+        padding: 22px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .navbar-brand {
+        font-size: 21px;
+    }
+
+    .home-btn {
+        padding: 8px 14px;
+        font-size: 13px;
+    }
+
+    .welcome-card h1 {
+        font-size: 22px;
+    }
+
+}
